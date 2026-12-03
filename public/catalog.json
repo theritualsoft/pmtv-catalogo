@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:13:45.935Z",
+  "generated_at": "2026-12-03T11:36:05.155Z",
   "items": [
     {
       "id": "PMTV-YT-Q8b7bLXX5xU",
@@ -268,23 +268,23 @@
     {
       "id": "PMTV-YT-912Pd1f2Obw",
       "title": "¡EL ESCÁNDALO DE PANCHA MERINO!,  IVETTE VERGARA Y MÁS | Hablemos de Todo un Poco #3",
-      "description": "¡Tercer capítulo de Hablemos de Todo un Poco junto a Patricia Maldonado! 💥\n\nLa Paty no se guarda nada y aclara la polémica en torno a Pancha Merino y el tratamiento de los paneles de televisión. Además, un duro descargo contra el humor que cruza la línea, el debate sobre el exceso de velocidad al volante tras el caso de Ivette Vergara, y una íntima y divertida conversación sobre matrimonio, crianza y salud mental junto a la psicóloga invitada Vivi Mandakovic.\n\n📌 En este capítulo:\n00:00 - Inicio y bienvenida\n01:38 - Nuevos proyectos de Paty: «Prohibido envejecer»\n12:15 - La verdad tras el caso de Pancha Merino y la crítica a la TV\n20:50 - Auspiciadores y contacto para emprendedores en pmtv.cl\n24:40 - Contingencia: disturbios en Europa y la realidad en Chile\n34:00 - Crítica al humor: Yerko Puchento, Natalia Valdebenito y los límites\n43:00 - Leyes, policías y la anécdota de la bicicleta\n47:15 - Fechas y cartelera de espectáculos de la Paty\n52:30 - Conversación con Vivi Mandakovic: Salud mental y soledad en Chile\n54:40 - La fórmula de pareja: ¿Por qué dormir en piezas separadas?\n01:04:00 - Crianza actual, falta de jerarquía y límites en los hijos\n01:20:50 - Exceso de velocidad: Ivette Vergara, Naya Fácil y la falta de sanciones duras\n01:25:30 - Justicia y delitos en Chile\n01:33:00 - Despedida y agradecimientos\n\n🌐 Contacto comercial y emprendedores:\n\nVisita https://pmtv.cl para publicitar tu marca en nuestro canal.\n\n🔔 ¡Suscríbete a Patricia Maldonado TV y activa la campanita para no perderte ningún estreno!\n\nDéjanos tu comentario: ¿Crees que la televisión y el humor actual cruzaron todos los límites? Te leemos abajo 👇\n\n#PatriciaMaldonado #HablemosDeTodoUnPoco #PMTV #FarándulaChilena #Debate #ActualidadChile",
+      "description": "",
       "content_type": "video",
       "source": "youtube",
       "url": "https://youtu.be/912Pd1f2Obw",
-      "thumbnail_url": "https://i.ytimg.com/vi_webp/912Pd1f2Obw/maxresdefault.webp",
+      "thumbnail_url": "https://i.ytimg.com/vi/912Pd1f2Obw/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAaUO1i2m4orD0vKqImKj5Xf_2zoA&usqp=CBQ",
       "published_at": "2026-10-27T22:05:30.000Z",
       "year": 2026,
-      "duration_seconds": null,
+      "duration_seconds": 5722,
       "premium": false,
       "featured": false,
       "requires_auth": false,
       "access_level": "public",
       "program_id": "hablemos-de-todo-un-poco",
-      "playlist_id": "streams",
+      "playlist_id": "PLN9RyDgKRw3g",
       "presentation": "landscape",
       "tags": [
-        "Directos PMTV",
+        "Hablemos de todo un poco",
         "PMTV"
       ],
       "status": "published"
@@ -320,7 +320,7 @@
       "content_type": "video",
       "source": "youtube",
       "url": "https://youtu.be/Tl7RtzJQk1Y",
-      "thumbnail_url": "https://i.ytimg.com/vi/Tl7RtzJQk1Y/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBUOJrnuRyfnPc9PPV8njZdl1855Q",
+      "thumbnail_url": "https://i.ytimg.com/vi/Tl7RtzJQk1Y/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBUOJrnuRyfnPc9PPV8njZdl1855Q&usqp=CBQ",
       "published_at": "2026-10-20T20:03:28.000Z",
       "year": 2026,
       "duration_seconds": 6872,
@@ -368,7 +368,7 @@
       "content_type": "video",
       "source": "youtube",
       "url": "https://youtu.be/EKzuB0e3SjQ",
-      "thumbnail_url": "https://i.ytimg.com/vi/EKzuB0e3SjQ/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCkAVq13oTEASJSzQRhhmhvK1vGZQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/EKzuB0e3SjQ/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCkAVq13oTEASJSzQRhhmhvK1vGZQ&usqp=CBQ",
       "published_at": "2026-10-14T19:57:10.000Z",
       "year": 2026,
       "duration_seconds": 6884,
@@ -545,6 +545,30 @@
       "requires_auth": false,
       "access_level": "public",
       "program_id": "directos-pmtv",
+      "playlist_id": "streams",
+      "presentation": "landscape",
+      "tags": [
+        "Directos PMTV",
+        "PMTV"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "PMTV-YT--Bio_ZLIkug",
+      "title": "¿PATY VUELVE CON LAS INDOMABLES?, RABAT, NELSON MAURI Y MÁS! | Hablemos de Todo un Poco #8",
+      "description": "¡Un nuevo capítulo de Con Canas y Sin Ganas! 🎙️\n\nPatricia Maldonado y Jorge Pino vuelven con sus opiniones sin filtro, recuerdos, anécdotas y el humor de siempre.\n\nEn este capítulo conversamos sobre:\n\n🇨🇱 *IANSA y el fin de una era:* después de 73 años, Chile se despide de la producción de azúcar de remolacha de IANSA. ¿Qué está pasando con nuestra industria nacional?\n\n🛒 *Black Friday:* ¿verdaderas ofertas o una excusa para comprar cosas que no necesitamos?\n\n☄️ *Asteroides y el fin del mundo:* la humanidad desarrolla tecnología para defenderse de posibles impactos. ¿Qué haríamos si supiéramos que se acerca el fin del mundo?\n\n🎵 *El regreso del vinilo:* los discos físicos vuelven a conquistar a las nuevas generaciones. ¿Antes disfrutábamos más la música? ¿Cuánto ha cambiado la industria musical?\n\nComparte tu opinión en los comentarios y acompáñanos en esta nueva conversación.\n\n🔔 ¡Suscríbete y activa la campanita! Ayúdanos a seguir creciendo y llegar a más personas.\n\nGracias por ser parte de la comunidad de Patricia Maldonado TV.\n\n#PatriciaMaldonado #ConCanasYSinGanas #PMTV #IANSA #Chile",
+      "content_type": "video",
+      "source": "youtube",
+      "url": "https://youtu.be/-Bio_ZLIkug",
+      "thumbnail_url": "https://i.ytimg.com/vi_webp/-Bio_ZLIkug/maxresdefault.webp",
+      "published_at": null,
+      "year": null,
+      "duration_seconds": null,
+      "premium": false,
+      "featured": false,
+      "requires_auth": false,
+      "access_level": "public",
+      "program_id": "hablemos-de-todo-un-poco",
       "playlist_id": "streams",
       "presentation": "landscape",
       "tags": [
