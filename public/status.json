@@ -1,6 +1,11 @@
 {
-  "started_at": "2026-12-27T02:20:12.609Z",
-  "completed_at": "2026-12-27T02:20:26.178Z",
+  "started_at": "2026-12-27T09:05:47.713Z",
+  "completed_at": "2026-12-27T09:12:14.909Z",
   "item_count": 241,
-  "errors": []
+  "errors": [
+    {
+      "program_id": "directos-pmtv",
+      "message": "Error: No se obtuvo ningun video valido; se conserva el catalogo anterior."
+    }
+  ]
 }
