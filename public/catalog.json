@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:55:14.830Z",
+  "generated_at": "2026-12-31T23:56:55.492Z",
   "items": [
     {
       "id": "PMTV-YT-0222tN8UD0Q",
@@ -698,13 +698,13 @@
       "status": "published"
     },
     {
-      "id": "PMTV-YT-q8_MRgi1D_s",
-      "title": "PATY MALDONADO | LO MEJOR DE LO MEJOR | DESPIDIENDO EL 2026",
+      "id": "PMTV-YT-PF28g-QsoLE",
+      "title": "PATY MALDONADO | LO MEJOR DE LO MEJOR PT. 2 | DESPIDIENDO EL 2026",
       "description": "MARATÓN DE PATY MALDONADO DESPIDIENDO EL AÑO!\n\n🔔 ¡Suscríbete al canal y activa la campanita para no perderte ningún estreno!\n👍 Déjanos tu like y cuéntanos en los comentarios qué te pareció este episodio.\n\n#PatriciaMaldonado #PatyMaldonado #PedroPascal #LosBronces #Chile #Política #HablemosDeTodoUnPoco",
       "content_type": "video",
       "source": "youtube",
-      "url": "https://youtu.be/q8_MRgi1D_s",
-      "thumbnail_url": "https://i.ytimg.com/vi_webp/q8_MRgi1D_s/maxresdefault.webp",
+      "url": "https://youtu.be/PF28g-QsoLE",
+      "thumbnail_url": "https://i.ytimg.com/vi_webp/PF28g-QsoLE/maxresdefault.webp",
       "published_at": null,
       "year": null,
       "duration_seconds": null,
@@ -717,6 +717,30 @@
       "presentation": "landscape",
       "tags": [
         "Directos PMTV",
+        "PMTV"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "PMTV-YT-q8_MRgi1D_s",
+      "title": "PATY MALDONADO | LO MEJOR DE LO MEJOR | DESPIDIENDO EL 2026",
+      "description": "",
+      "content_type": "video",
+      "source": "youtube",
+      "url": "https://youtu.be/q8_MRgi1D_s",
+      "thumbnail_url": "https://i.ytimg.com/vi/q8_MRgi1D_s/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBwD8GxQl3rZHjw-g_y2jUKu3UX3w",
+      "published_at": null,
+      "year": null,
+      "duration_seconds": 71558,
+      "premium": false,
+      "featured": false,
+      "requires_auth": false,
+      "access_level": "public",
+      "program_id": "hablemos-de-todo-un-poco",
+      "playlist_id": "PLN9RyDgKRw3g",
+      "presentation": "landscape",
+      "tags": [
+        "Hablemos de todo un poco",
         "PMTV"
       ],
       "status": "published"
